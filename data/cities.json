@@ -1,0 +1,54 @@
+{
+    "cities": {
+        "delhi": {
+            "name": "Delhi",
+            "state": "Delhi",
+            "popular_categories": ["Historical", "Cultural", "Shopping", "Food"]
+        },
+        "mumbai": {
+            "name": "Mumbai",
+            "state": "Maharashtra",
+            "popular_categories": ["Beaches", "Entertainment", "Historical", "Shopping"]
+        },
+        "jaipur": {
+            "name": "Jaipur",
+            "state": "Rajasthan",
+            "popular_categories": ["Historical", "Cultural", "Shopping", "Fort"]
+        },
+        "agra": {
+            "name": "Agra",
+            "state": "Uttar Pradesh",
+            "popular_categories": ["Historical", "Monument", "Cultural"]
+        },
+        "goa": {
+            "name": "Goa",
+            "state": "Goa",
+            "popular_categories": ["Beaches", "Adventure", "Nightlife", "Food"]
+        },
+        "kerala": {
+            "name": "Kerala",
+            "state": "Kerala",
+            "popular_categories": ["Backwaters", "Nature", "Ayurveda", "Beaches"]
+        },
+        "varanasi": {
+            "name": "Varanasi",
+            "state": "Uttar Pradesh",
+            "popular_categories": ["Spiritual", "Cultural", "Historical", "Ghats"]
+        },
+        "udaipur": {
+            "name": "Udaipur",
+            "state": "Rajasthan",
+            "popular_categories": ["Lakes", "Palaces", "Romantic", "Cultural"]
+        },
+        "kolkata": {
+            "name": "Kolkata",
+            "state": "West Bengal",
+            "popular_categories": ["Cultural", "Historical", "Food", "Colonial"]
+        },
+        "chennai": {
+            "name": "Chennai",
+            "state": "Tamil Nadu",
+            "popular_categories": ["Temples", "Beaches", "Cultural", "Food"]
+        }
+    }
+}
